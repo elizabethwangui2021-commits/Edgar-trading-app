@@ -1,0 +1,1 @@
+# Edgar-trading-app
